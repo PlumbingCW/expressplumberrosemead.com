@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expressplumberrosemead.com/about/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://expressplumberrosemead.com/blog/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/burst-pipe-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/check-for-hidden-water-leak-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/clean-main-sewer-line-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/commercial-plumbing/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/burst-1-75b8facddb.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/check-for-hidden-water-leak-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/clean-main-sewer-line-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/commercial-2-ff075eacf7.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/commercial-1-3f946a580d.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberrosemead.com/contact/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/drain-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/faucet-repair-cost-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/faucet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/fluidmaster-toilet-repair-kit-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/garbage-disposal-humming-not-working-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/garbage-disposal-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/hydro-jetting/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/drain-x2-26c5b44f3e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/faucet-repair-cost-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/fluidmaster-toilet-repair-kit-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/garbage-disposal-humming-not-working-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/disposal-1-adaaebfac3.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/hydro-2-d83cfc4b36.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberrosemead.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/kitchen-plumbing-installation-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/leak-detection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/leaking-bathtub-faucet-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/pipe-lining-vs-replacement-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-el-monte/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-garvey-avenue-rosemead/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-montebello/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-monterey-park/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-savannah-rosemead/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumber-temple-city/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumbing-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/plumbing-repair-estimates-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/kitchen-plumbing-installation-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/leaking-bathtub-faucet-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/pipe-lining-vs-replacement-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-el-monte/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-garvey-avenue-rosemead/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-montebello/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-monterey-park/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-savannah-rosemead/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumber-temple-city/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/shower-1-47b3f40a05.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/plumbing-repair-estimates-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberrosemead.com/privacy/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/repiping/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberrosemead.com/service-area/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://expressplumberrosemead.com/services/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/sewer-inspection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/sewer-line-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/sewer-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/slab-leak-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/tank-vs-tankless-water-heater-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/tankless-water-heater/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/drain-x4-6690749bf2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/sewer-1-c933a20843.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/slab-leak-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/tank-vs-tankless-water-heater-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberrosemead.com/terms/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/toilet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-heater-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-heater-pressure-relief-valve-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-heater-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-heater-replacement/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-heater-strapping-california-rosemead-ca/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberrosemead.com/water-softener-filtration/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberrosemead.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-heater-pressure-relief-valve-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/relief-x1-5a00a621d2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-heater-strapping-california-rosemead-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/heater-strap-b1-3dd436c81d.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/waterline-2-93d385aeaa.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberrosemead.com/water-softener-filtration/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/softener-2-5fc72fc7c2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberrosemead.com/assets/images/editorial/softener-3-e2c6e47b9c.webp</image:loc></image:image></url>
 </urlset>
